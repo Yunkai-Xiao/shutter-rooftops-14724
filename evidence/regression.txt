@@ -1,0 +1,38 @@
+NF sweep cases=61 rows=3660 landed=12 expected=12
+NF exposure-37-48 PASS
+NF trace-csv PASS
+NF single-shot PASS
+NF miss-reasons PASS
+NF tap-height PASS
+NF buffer PASS
+NF rest-on-dark PASS
+NF release-required PASS
+NF walk-off PASS
+NF ledge-grace PASS
+NF fall-reset PASS
+NF keep-film PASS
+NF one-way PASS
+NF relative-y PASS
+NF carry-reversal PASS
+NF roof=1 land=1 tick=48 x=144 foot16=3040 film=1
+NF roof=1 land=2 tick=104 x=232 foot16=2832 film=2
+NF roof=1 land=3 tick=168 x=336 foot16=2832 film=3
+NF roof=1 land=4 tick=224 x=424 foot16=2624 film=3
+NF route-1 PASS
+NF roof=2 land=1 tick=44 x=136 foot16=2784 film=4
+NF roof=2 land=2 tick=112 x=240 foot16=3056 film=5
+NF roof=2 land=3 tick=157 x=326 foot16=2704 film=6
+NF roof=2 land=4 tick=226 x=442 foot16=2880 film=6
+NF route-2 PASS
+NF roof=3 land=1 tick=44 x=136 foot16=2896 film=7
+NF roof=3 land=2 tick=100 x=238 foot16=2768 film=8
+NF roof=3 land=3 tick=154 x=337 foot16=2672 film=9
+NF roof=3 land=4 tick=205 x=439 foot16=2496 film=9
+NF route-3 PASS
+NF final PASS
+NF new-roll PASS
+NF timing roof=1 variants=160 clear=152 full=152
+NF timing roof=2 variants=160 clear=150 full=126
+NF timing roof=3 variants=150 clear=148 full=147
+NF timing-470 PASS
+NIGHTFILM TEST PASS

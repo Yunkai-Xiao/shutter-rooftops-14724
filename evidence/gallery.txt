@@ -1,0 +1,16 @@
+NF FRAME stage=0 tick=0 foot=3040 deck=0 film=0 clear=0
+NF FRAME stage=0 tick=38 foot=2660 deck=-1 film=0 clear=0
+NF FRAME stage=0 tick=44 foot=2864 deck=-1 film=0 clear=0
+NF FRAME stage=0 tick=48 foot=3040 deck=1 film=1 clear=0
+NF FRAME stage=0 tick=56 foot=3488 deck=-1 film=0 clear=0
+NF FRAME stage=1 tick=103 foot=2649 deck=-1 film=4 clear=0
+NF FRAME stage=2 tick=150 foot=2516 deck=-1 film=8 clear=0
+NF FRAME stage=2 tick=205 foot=2496 deck=4 film=9 clear=1
+NF FRAME stage=0 tick=36 foot=2608 deck=-1 film=0 clear=0
+NF FRAME stage=0 tick=48 foot=3040 deck=1 film=1 clear=0
+NF FRAME stage=0 tick=49 foot=3089 deck=-1 film=0 clear=0
+NF FRAME stage=0 tick=28 foot=2480 deck=-1 film=0 clear=0
+NF FRAME stage=1 tick=53 foot=2784 deck=1 film=4 clear=0
+NF FRAME stage=0 tick=70 foot=3089 deck=-1 film=1 clear=0
+NF FRAME stage=0 tick=55 foot=3425 deck=-1 film=0 clear=0
+NIGHTFILM GALLERY PASS

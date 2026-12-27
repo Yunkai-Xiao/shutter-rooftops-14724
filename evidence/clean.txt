@@ -1,0 +1,16 @@
+NightFilm | UE 5.9.0 CL 61469031 | starter | All
+Result: Succeeded
+NIGHTFILM STARTER PASS
+NIGHTFILM GALLERY PASS
+NIGHTFILM GALLERY PASS
+NF pictures 1024x768 count=1 unique=1 minColors=279 PASS
+NF pictures 1280x720 count=1 unique=1 minColors=341 PASS
+NightFilm | UE 5.9.0 CL 61469031 | reference | All
+Result: Succeeded
+NIGHTFILM TEST PASS
+NIGHTFILM INPUT PASS
+NIGHTFILM GALLERY PASS
+NIGHTFILM GALLERY PASS
+NF pictures 1024x768 count=15 unique=15 minColors=253 PASS
+NF pictures 1280x720 count=15 unique=15 minColors=294 PASS
+NightFilm All OK

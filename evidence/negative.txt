@@ -1,0 +1,6 @@
+Run.ps1 -Action Test -NegativeControl
+NF intentional-negative FAIL
+NIGHTFILM TEST FAIL
+Unreal process exit = 0
+PowerShell wrapper exit = 2
+Expected failure detected.
